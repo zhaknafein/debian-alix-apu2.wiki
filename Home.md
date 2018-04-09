@@ -56,8 +56,8 @@ GRUB_SERIAL_COMMAND="serial --unit=0 --speed=115200 --word=8 --parity=no --stop=
 I have modified this options:
 * `GRUB_CMDLINE_LINUX_DEFAULT`: remove the `quiet` option to get a verbose output
 * `GRUB_CMDLINE_LINUX`: enable console on ttyS0 with 115200 speed, no parity and 8 data bits
-* `GRUB_DISABLE_LINUX_UUID`: useful for cloning SD cards, boot from /dev/mmcblk0p1
-* `GRUB_INIT_TUNE`: play a beep when booted 
+* `GRUB_DISABLE_LINUX_UUID`: useful for cloning SD cards, use device name instead of UUID (e.g. `/dev/mmcblk0p1`)
+* `GRUB_INIT_TUNE`: play a beep when booted
 * `GRUB_TERMINAL`: redirect output to both console and serial
 * `GRUB_SERIAL_COMMAND`: setup serial configuration
 
